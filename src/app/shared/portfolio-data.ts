@@ -109,6 +109,36 @@ export const PROJECTS: Project[] = [
     stack: ['Angular', 'PO-UI', 'WebChannel', 'Charts']
   },
   {
+    id: 'entradas',
+    image: 'projects/entradas-enderecamento.webp',
+    name: 'Entradas × Endereçamento',
+    category: 'erp',
+    domain: 'entradas-enderecamento',
+    url: 'https://michelssalves.github.io/entradas-enderecamento/',
+    repo: 'https://github.com/michelssalves/entradas-enderecamento',
+    stack: ['Angular', 'PO-UI', 'WebChannel', 'Charts']
+  },
+  {
+    id: 'espelho',
+    image: 'projects/espelho-ponto.webp',
+    name: 'Espelho do Ponto',
+    category: 'erp',
+    domain: 'espelho-ponto',
+    url: 'https://michelssalves.github.io/espelho-ponto/',
+    repo: 'https://github.com/michelssalves/espelho-ponto',
+    stack: ['Angular', 'PO-UI', 'WebChannel', 'TLPP']
+  },
+  {
+    id: 'gerencial',
+    image: 'projects/gerencial-rh.webp',
+    name: 'Gerencial RH',
+    category: 'erp',
+    domain: 'gerencial-rh',
+    url: 'https://michelssalves.github.io/gerencial-rh/',
+    repo: 'https://github.com/michelssalves/gerencial-rh',
+    stack: ['Angular', 'PO-UI', 'WebChannel', 'TLPP']
+  },
+  {
     id: 'estoque',
     image: 'projects/stock-control-vue.webp',
     name: 'Custos de Estoque',

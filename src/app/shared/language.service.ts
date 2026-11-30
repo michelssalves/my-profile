@@ -49,6 +49,12 @@ const translations: Record<Language, Record<string, string>> = {
       'Livro fiscal item a item com CBS e IBS da reforma tributária, CST e cClassTrib, com consulta otimizada no banco.',
     'projects.aprovacoes':
       'Pedidos, notas e solicitações de pagamento parados na alçada, com fluxo por nível, indicadores, gráficos e Excel.',
+    'projects.entradas':
+      'Cada item de nota de entrada da aprovação do pedido até o endereçamento no estoque, com tempo por etapa, gráficos e Excel.',
+    'projects.espelho':
+      'Espelho do ponto dia a dia, com marcações, jornada, horas extras, ausências e totais do período por centro de custo.',
+    'projects.gerencial':
+      'Relatório gerencial de funcionários mês a mês ou foto do dia, com colunas liberadas pelo nível de acesso do usuário.',
     'projects.estoque':
       'Painel de custos de estoque e compras no modelo Protheus, em Vue: indicadores, filtros e gráficos de preço.',
     'projects.visit': 'Visitar site',
@@ -227,6 +233,12 @@ const translations: Record<Language, Record<string, string>> = {
       'Item-level tax ledger with Brazil’s new CBS and IBS taxes, CST and cClassTrib, backed by a tuned database query.',
     'projects.aprovacoes':
       'Purchase orders, invoices and payment requests waiting for approval, with per-level flow, KPIs, charts and Excel.',
+    'projects.entradas':
+      'Every inbound invoice item from purchase order approval to stock put-away, with time per stage, charts and Excel.',
+    'projects.espelho':
+      'Daily time-clock report with punches, workday, overtime, absences and period totals by cost center.',
+    'projects.gerencial':
+      'Employee management report by month or as a snapshot of the day, with columns released by the user access level.',
     'projects.estoque':
       'Stock cost and purchasing dashboard following the Protheus model, built in Vue: KPIs, filters and price charts.',
     'projects.visit': 'Visit website',
@@ -405,6 +417,12 @@ const translations: Record<Language, Record<string, string>> = {
       'Libro fiscal ítem por ítem con CBS e IBS de la reforma tributaria brasileña, CST y cClassTrib, con consulta optimizada.',
     'projects.aprovacoes':
       'Pedidos, facturas y solicitudes de pago pendientes de aprobación, con flujo por nivel, indicadores, gráficos y Excel.',
+    'projects.entradas':
+      'Cada ítem de factura de entrada desde la aprobación del pedido hasta el direccionamiento en el inventario, con tiempo por etapa, gráficos y Excel.',
+    'projects.espelho':
+      'Registro de asistencia día a día, con marcaciones, jornada, horas extras, ausencias y totales del período por centro de costo.',
+    'projects.gerencial':
+      'Informe gerencial de empleados mes a mes o foto del día, con columnas liberadas según el nivel de acceso del usuario.',
     'projects.estoque':
       'Panel de costos de inventario y compras en el modelo Protheus, en Vue: indicadores, filtros y gráficos de precio.',
     'projects.visit': 'Visitar sitio',
