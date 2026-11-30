@@ -13,11 +13,15 @@ export class Hero {
 
   private typingTimer: ReturnType<typeof setInterval> | undefined;
 
+  // Versão no link: o PDF mantém o mesmo nome, e sem ela o navegador continua mostrando o antigo do cache.
+  // Troque a data sempre que atualizar os currículos.
+  private readonly cvVersion = '20261130';
+
   readonly cvLink = computed(() => {
     const lang = this.i18n.lang();
-    if (lang === 'en') return 'cv/CV.Michel.en.pdf';
-    if (lang === 'es') return 'cv/CV.Michel.es.pdf';
-    return 'CV.Michel.pdf';
+    if (lang === 'en') return `cv/CV.Michel.en.pdf?v=${this.cvVersion}`;
+    if (lang === 'es') return `cv/CV.Michel.es.pdf?v=${this.cvVersion}`;
+    return `CV.Michel.pdf?v=${this.cvVersion}`;
   });
 
   constructor() {
