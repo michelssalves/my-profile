@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
     domain: 'poui-dashboard-rh',
     url: 'https://michelssalves.github.io/poui-dashboard-rh/#/dashboard-rh',
     repo: 'https://github.com/michelssalves/poui-dashboard-rh',
-    stack: ['Angular', 'PO-UI', 'Protheus REST']
+    stack: ['Angular', 'PO-UI', 'WebChannel', 'Charts']
   },
   {
     id: 'invoice',
@@ -126,16 +126,6 @@ export const PROJECTS: Project[] = [
     domain: 'espelho-ponto',
     url: 'https://michelssalves.github.io/espelho-ponto/',
     repo: 'https://github.com/michelssalves/espelho-ponto',
-    stack: ['Angular', 'PO-UI', 'WebChannel', 'TLPP']
-  },
-  {
-    id: 'gerencial',
-    image: 'projects/gerencial-rh.webp',
-    name: 'Gerencial RH',
-    category: 'erp',
-    domain: 'gerencial-rh',
-    url: 'https://michelssalves.github.io/gerencial-rh/',
-    repo: 'https://github.com/michelssalves/gerencial-rh',
     stack: ['Angular', 'PO-UI', 'WebChannel', 'TLPP']
   },
   {

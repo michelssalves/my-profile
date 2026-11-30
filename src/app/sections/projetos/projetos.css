@@ -184,11 +184,6 @@
   --tone-b: #082a36;
 }
 
-.preview[data-project='gerencial'] {
-  --tone-a: #8a3a5c;
-  --tone-b: #2e1320;
-}
-
 .browser-bar {
   display: flex;
   align-items: center;

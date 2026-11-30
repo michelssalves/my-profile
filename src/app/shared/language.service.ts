@@ -42,7 +42,7 @@ const translations: Record<Language, Record<string, string>> = {
     'projects.zubartez':
       'Portfólio de ilustrador com visual cartoon, orçamento pelo WhatsApp e painel para o artista publicar as próprias obras.',
     'projects.dashboardrh':
-      'Painel de indicadores de RH em PO-UI, consumindo dados do Protheus via REST.',
+      'Quadro de funcionários com HC × budget por departamento, cartões clicáveis e o relatório gerencial com colunas liberadas pelo nível de acesso.',
     'projects.invoice':
       'Notas de entrada com impostos retidos e SLA do 3-way à digitação, aberto dentro do Protheus e migrado de REST para WebChannel.',
     'projects.ibscbs':
@@ -53,8 +53,6 @@ const translations: Record<Language, Record<string, string>> = {
       'Cada item de nota de entrada da aprovação do pedido até o endereçamento no estoque, com tempo por etapa, gráficos e Excel.',
     'projects.espelho':
       'Espelho do ponto dia a dia, com marcações, jornada, horas extras, ausências e totais do período por centro de custo.',
-    'projects.gerencial':
-      'Relatório gerencial de funcionários mês a mês ou foto do dia, com colunas liberadas pelo nível de acesso do usuário.',
     'projects.estoque':
       'Painel de custos de estoque e compras no modelo Protheus, em Vue: indicadores, filtros e gráficos de preço.',
     'projects.visit': 'Visitar site',
@@ -226,7 +224,7 @@ const translations: Record<Language, Record<string, string>> = {
     'projects.zubartez':
       'Illustrator portfolio with a cartoon look, quotes via WhatsApp and an admin panel for the artist to publish his own work.',
     'projects.dashboardrh':
-      'HR KPI dashboard built with PO-UI, consuming Protheus data through REST.',
+      'Headcount dashboard with HC × budget by department, clickable cards and the management report with columns released by access level.',
     'projects.invoice':
       'Incoming invoices with withheld taxes and 3-way-to-entry SLA, running inside Protheus and migrated from REST to WebChannel.',
     'projects.ibscbs':
@@ -237,8 +235,6 @@ const translations: Record<Language, Record<string, string>> = {
       'Every inbound invoice item from purchase order approval to stock put-away, with time per stage, charts and Excel.',
     'projects.espelho':
       'Daily time-clock report with punches, workday, overtime, absences and period totals by cost center.',
-    'projects.gerencial':
-      'Employee management report by month or as a snapshot of the day, with columns released by the user access level.',
     'projects.estoque':
       'Stock cost and purchasing dashboard following the Protheus model, built in Vue: KPIs, filters and price charts.',
     'projects.visit': 'Visit website',
@@ -410,7 +406,7 @@ const translations: Record<Language, Record<string, string>> = {
     'projects.zubartez':
       'Portafolio de ilustrador con estilo cartoon, presupuestos por WhatsApp y panel para que el artista publique sus propias obras.',
     'projects.dashboardrh':
-      'Panel de indicadores de RRHH en PO-UI, consumiendo datos de Protheus vía REST.',
+      'Cuadro de empleados con HC × presupuesto por departamento, tarjetas clicables y el informe gerencial con columnas liberadas por nivel de acceso.',
     'projects.invoice':
       'Facturas de entrada con impuestos retenidos y SLA del 3-way a la digitación, dentro de Protheus y migrado de REST a WebChannel.',
     'projects.ibscbs':
@@ -421,8 +417,6 @@ const translations: Record<Language, Record<string, string>> = {
       'Cada ítem de factura de entrada desde la aprobación del pedido hasta el direccionamiento en el inventario, con tiempo por etapa, gráficos y Excel.',
     'projects.espelho':
       'Registro de asistencia día a día, con marcaciones, jornada, horas extras, ausencias y totales del período por centro de costo.',
-    'projects.gerencial':
-      'Informe gerencial de empleados mes a mes o foto del día, con columnas liberadas según el nivel de acceso del usuario.',
     'projects.estoque':
       'Panel de costos de inventario y compras en el modelo Protheus, en Vue: indicadores, filtros y gráficos de precio.',
     'projects.visit': 'Visitar sitio',
