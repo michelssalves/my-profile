@@ -15,7 +15,7 @@ export class Hero {
 
   // Versão no link: o PDF mantém o mesmo nome, e sem ela o navegador continua mostrando o antigo do cache.
   // Troque a data sempre que atualizar os currículos.
-  private readonly cvVersion = '20261130';
+  private readonly cvVersion = '20261130b';
 
   readonly cvLink = computed(() => {
     const lang = this.i18n.lang();
